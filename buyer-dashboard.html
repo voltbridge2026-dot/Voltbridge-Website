@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Buyer Dashboard | VoltBridge</title><style>
+:root{--navy:#152B45;--green:#168A69;--bg:#F3F6F9;--muted:#718096;--line:#E5EAF0}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--navy);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header{background:white;border-bottom:1px solid var(--line);padding:18px 5%;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.logo{font-size:24px;font-weight:800;text-decoration:none;color:var(--navy)}.logo span{color:var(--green)}
+nav{display:flex;gap:20px;flex-wrap:wrap}nav a{font-size:14px;color:#526174;text-decoration:none}
+main{max-width:1080px;margin:38px auto;padding:0 22px}.eyebrow{font-size:12px;letter-spacing:1.5px;color:var(--green);font-weight:800;text-transform:uppercase}
+h1{font-size:34px;margin:8px 0}p{color:var(--muted);line-height:1.6}
+.notice{background:#EAF5F1;border:1px solid #CDE7DC;color:#28624F;border-radius:12px;padding:14px 16px;margin:22px 0;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:24px 0}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:20px}
+.label{font-size:13px;color:var(--muted)}.stat{font-size:28px;font-weight:800;margin:8px 0}
+h2{font-size:20px;margin-top:32px}table{width:100%;border-collapse:collapse;background:white;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:14px;border-bottom:1px solid var(--line);font-size:13px}th{color:var(--muted);background:#FAFBFC}
+.tag{background:#EAF5F1;color:var(--green);padding:5px 9px;border-radius:20px;font-size:11px;font-weight:700}
+button{background:var(--green);color:white;padding:11px 16px;border:0;border-radius:9px;font-weight:700;cursor:pointer}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:30px}
+@media(max-width:700px){.grid{grid-template-columns:1fr}h1{font-size:28px}table{display:block;overflow-x:auto}}
+</style></head><body>
+<header><a class="logo" href="index.html">volt<span>bridge.</span></a><nav><a href="index.html">Home</a><a href="suppliers.html">For Suppliers</a><a href="buyers.html">For Buyers</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></header>
+<main><div class="eyebrow">VoltBridge workspace · Demo</div><h1>Buyer Dashboard</h1><p>Explore example battery opportunities and preview how a buyer workspace could work.</p>
+<div class="notice"><strong>Demonstration only:</strong> This page uses fictional sample data. It is not connected to accounts, live inventory, suppliers or transactions. Do not enter real company or battery information.</div>
+<div class="grid"><div class="card"><div class="label">Example listings</div><div class="stat">12</div><div class="label">Fictional demo inventory</div></div><div class="card"><div class="label">Saved opportunities</div><div class="stat">3</div><div class="label">Sample saved items</div></div><div class="card"><div class="label">Account</div><div class="stat">Demo</div><div class="label">No sign-in or personal data</div></div></div><h2>Example battery listings</h2><table><thead><tr><th>Reference</th><th>Item</th><th>Region</th><th>Status</th></tr></thead><tbody><tr><td>VB-DEMO-001</td><td>EV module set</td><td>Benelux</td><td><span class="tag">Sample listing</span></td></tr><tr><td>VB-DEMO-002</td><td>Battery pack</td><td>Western Europe</td><td><span class="tag">Sample listing</span></td></tr><tr><td>VB-DEMO-003</td><td>Battery modules</td><td>Central Europe</td><td><span class="tag">Sample listing</span></td></tr></tbody></table>
+<h2>Next steps</h2><div class="card"><p>When a secure backend and professional review process are available, this area could support verified buyer accounts, search filters, saved listings and enquiries.</p><button onclick="alert('Preview only — this feature is not connected or enabled.')">Preview feature</button></div></main><footer>© VoltBridge · Early-stage concept · Demo dashboard</footer></body></html>
